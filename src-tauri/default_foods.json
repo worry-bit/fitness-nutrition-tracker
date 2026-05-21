@@ -1,0 +1,242 @@
+[
+  {
+    "preset_key": "cooked_rice",
+    "name": "米饭",
+    "conversion_category": "carbs",
+    "protein_per_100g": 2.6,
+    "carbs_per_100g": 25.9,
+    "fat_per_100g": 0.3,
+    "calories_per_100g": 116,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "steamed_bun",
+    "name": "馒头",
+    "conversion_category": "carbs",
+    "protein_per_100g": 7,
+    "carbs_per_100g": 47,
+    "fat_per_100g": 1.1,
+    "calories_per_100g": 223,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "oats",
+    "name": "燕麦片",
+    "conversion_category": "carbs",
+    "protein_per_100g": 13.2,
+    "carbs_per_100g": 67,
+    "fat_per_100g": 6.5,
+    "calories_per_100g": 379,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "rye_flakes",
+    "name": "黑麦片",
+    "conversion_category": "carbs",
+    "protein_per_100g": 10,
+    "carbs_per_100g": 60,
+    "fat_per_100g": 2,
+    "calories_per_100g": 330,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "sweet_potato",
+    "name": "红薯",
+    "conversion_category": "carbs",
+    "protein_per_100g": 1.6,
+    "carbs_per_100g": 20.1,
+    "fat_per_100g": 0.2,
+    "calories_per_100g": 86,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "potato",
+    "name": "土豆",
+    "conversion_category": "carbs",
+    "protein_per_100g": 2,
+    "carbs_per_100g": 17.2,
+    "fat_per_100g": 0.1,
+    "calories_per_100g": 77,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "banana",
+    "name": "香蕉",
+    "conversion_category": "carbs",
+    "protein_per_100g": 1.1,
+    "carbs_per_100g": 22.8,
+    "fat_per_100g": 0.3,
+    "calories_per_100g": 89,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "protein_powder",
+    "name": "蛋白粉",
+    "conversion_category": "protein",
+    "protein_per_100g": 75,
+    "carbs_per_100g": 8,
+    "fat_per_100g": 5,
+    "calories_per_100g": 390,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "chicken_breast",
+    "name": "鸡胸肉",
+    "conversion_category": "protein",
+    "protein_per_100g": 31,
+    "carbs_per_100g": 0,
+    "fat_per_100g": 3.6,
+    "calories_per_100g": 165,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "beef_lean",
+    "name": "牛肉",
+    "conversion_category": "protein",
+    "protein_per_100g": 26,
+    "carbs_per_100g": 0,
+    "fat_per_100g": 15,
+    "calories_per_100g": 250,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "egg_white",
+    "name": "鸡蛋白",
+    "conversion_category": "protein",
+    "protein_per_100g": 11,
+    "carbs_per_100g": 0.7,
+    "fat_per_100g": 0.2,
+    "calories_per_100g": 52,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "chicken_thigh",
+    "name": "鸡腿肉",
+    "conversion_category": "protein",
+    "protein_per_100g": 18.6,
+    "carbs_per_100g": 0,
+    "fat_per_100g": 6.5,
+    "calories_per_100g": 140,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "shrimp",
+    "name": "虾仁",
+    "conversion_category": "protein",
+    "protein_per_100g": 20,
+    "carbs_per_100g": 0.2,
+    "fat_per_100g": 1,
+    "calories_per_100g": 99,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "tofu",
+    "name": "北豆腐",
+    "conversion_category": "protein",
+    "protein_per_100g": 8.1,
+    "carbs_per_100g": 3.7,
+    "fat_per_100g": 4.8,
+    "calories_per_100g": 82,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "cod",
+    "name": "鳕鱼",
+    "conversion_category": "protein",
+    "protein_per_100g": 18,
+    "carbs_per_100g": 0,
+    "fat_per_100g": 0.7,
+    "calories_per_100g": 82,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "egg_yolk",
+    "name": "蛋黄",
+    "conversion_category": "fat",
+    "protein_per_100g": 16,
+    "carbs_per_100g": 3.6,
+    "fat_per_100g": 26.5,
+    "calories_per_100g": 322,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "chicken_skin",
+    "name": "鸡皮",
+    "conversion_category": "fat",
+    "protein_per_100g": 13.3,
+    "carbs_per_100g": 0,
+    "fat_per_100g": 40,
+    "calories_per_100g": 420,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "peanut",
+    "name": "花生",
+    "conversion_category": "fat",
+    "protein_per_100g": 25.8,
+    "carbs_per_100g": 16.1,
+    "fat_per_100g": 49.2,
+    "calories_per_100g": 567,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "avocado",
+    "name": "牛油果",
+    "conversion_category": "fat",
+    "protein_per_100g": 2,
+    "carbs_per_100g": 8.5,
+    "fat_per_100g": 14.7,
+    "calories_per_100g": 160,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "olive_oil",
+    "name": "橄榄油",
+    "conversion_category": "fat",
+    "protein_per_100g": 0,
+    "carbs_per_100g": 0,
+    "fat_per_100g": 100,
+    "calories_per_100g": 884,
+    "gap_conversion_enabled": true
+  },
+  {
+    "preset_key": "broccoli",
+    "name": "西兰花",
+    "conversion_category": "fiber_vitamin",
+    "protein_per_100g": 2.8,
+    "carbs_per_100g": 6.6,
+    "fat_per_100g": 0.4,
+    "calories_per_100g": 34,
+    "gap_conversion_enabled": false
+  },
+  {
+    "preset_key": "cucumber",
+    "name": "黄瓜",
+    "conversion_category": "fiber_vitamin",
+    "protein_per_100g": 0.7,
+    "carbs_per_100g": 3.6,
+    "fat_per_100g": 0.1,
+    "calories_per_100g": 16,
+    "gap_conversion_enabled": false
+  },
+  {
+    "preset_key": "tomato",
+    "name": "番茄",
+    "conversion_category": "fiber_vitamin",
+    "protein_per_100g": 0.9,
+    "carbs_per_100g": 3.9,
+    "fat_per_100g": 0.2,
+    "calories_per_100g": 18,
+    "gap_conversion_enabled": false
+  },
+  {
+    "preset_key": "spinach",
+    "name": "菠菜",
+    "conversion_category": "fiber_vitamin",
+    "protein_per_100g": 2.9,
+    "carbs_per_100g": 3.6,
+    "fat_per_100g": 0.4,
+    "calories_per_100g": 23,
+    "gap_conversion_enabled": false
+  }
+]

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Healthy Calculate app icon</title>
+  <desc id="desc">A green desktop app icon with Healthy in the upper left and Calculate in the lower right.</desc>
+  <defs>
+    <linearGradient id="bg" x1="130" y1="70" x2="900" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#33B982"/>
+      <stop offset="0.48" stop-color="#16856C"/>
+      <stop offset="1" stop-color="#0B584A"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="355" y1="350" x2="700" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FFF5" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#DDF5E4" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="190" y1="120" x2="860" y2="870" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE6B5"/>
+      <stop offset="1" stop-color="#FF8F64"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#073D35" flood-opacity="0.2"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#073D35" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" rx="232" fill="url(#bg)"/>
+  <path d="M828 104c52 62 77 142 71 229-5 66-28 129-65 178-20-92-74-167-153-215 76-10 125-68 147-192Z" fill="#86E6B1" opacity="0.34"/>
+  <path d="M138 802c83 70 184 92 281 61-82-34-148-96-188-174-28 62-59 94-93 113Z" fill="#A9F2C6" opacity="0.28"/>
+
+  <g filter="url(#shadow)" opacity="0.86">
+    <rect x="364" y="356" width="296" height="256" rx="58" fill="url(#panel)"/>
+    <rect x="391" y="389" width="242" height="54" rx="24" fill="#FFFFFF" opacity="0.48"/>
+    <g opacity="0.74">
+      <rect x="397" y="480" width="52" height="43" rx="18" fill="#FFFFFF"/>
+      <rect x="486" y="480" width="52" height="43" rx="18" fill="#FFFFFF"/>
+      <rect x="575" y="480" width="52" height="43" rx="18" fill="#FFFFFF"/>
+      <rect x="397" y="548" width="52" height="43" rx="18" fill="#FFFFFF"/>
+      <rect x="486" y="548" width="52" height="43" rx="18" fill="#FFFFFF"/>
+      <rect x="575" y="548" width="52" height="43" rx="18" fill="#FFFFFF"/>
+    </g>
+    <g fill="#16856C" opacity="0.86">
+      <rect x="413" y="500" width="20" height="7" rx="4"/>
+      <rect x="502" y="496" width="20" height="7" rx="4"/>
+      <rect x="508" y="490" width="7" height="20" rx="4"/>
+      <rect x="591" y="494" width="22" height="7" rx="4"/>
+      <rect x="591" y="506" width="22" height="7" rx="4"/>
+      <circle cx="423" cy="570" r="5"/>
+      <circle cx="512" cy="570" r="5"/>
+      <path d="M590 562h24v7h-24zM590 575h24v7h-24z"/>
+    </g>
+  </g>
+
+  <path d="M618 288c52 3 94 26 123 66-55 2-97 26-125 74-16-46-15-92 2-140Z" fill="url(#accent)" opacity="0.92" filter="url(#softShadow)"/>
+  <path d="M625 418c34-55 75-84 121-92" fill="none" stroke="#0B584A" stroke-width="13" stroke-linecap="round" opacity="0.45"/>
+
+  <text x="74" y="240" fill="#F8FFF5" font-family="Avenir Next, Inter, SF Pro Display, Helvetica Neue, Arial, sans-serif" font-weight="850" letter-spacing="-5">
+    <tspan font-size="246">H</tspan><tspan font-size="112" dx="-13" dy="-8">ealthy</tspan>
+  </text>
+
+  <text x="950" y="858" text-anchor="end" fill="#F8FFF5" font-family="Avenir Next, Inter, SF Pro Display, Helvetica Neue, Arial, sans-serif" font-weight="875" letter-spacing="-5">
+    <tspan font-size="250">C</tspan><tspan font-size="105" dx="-14" dy="-9">alculate</tspan>
+  </text>
+</svg>
